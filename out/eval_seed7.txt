@@ -1,0 +1,11 @@
+COUNT      true 27   predicted 28   error +1
+           matched in time 27/27, false counts 1, missed 0
+OBJECT SPD MAE 4.3 mm/s, median rel err 0.4%
+           slipping can: true 166 mm/s, measured 166 mm/s
+BELT SPEED MAE 3.1 mm/s, p95 12.7 mm/s (range 0-230 mm/s)
+           while stopped: reported 0 on 100% of frames
+           steady 180   MAE 1.6 mm/s
+           stop         MAE 0.0 mm/s
+           fast 230     MAE 1.4 mm/s
+           lights fail  MAE 1.5 mm/s
+           flicker      MAE 0.8 mm/s
