@@ -76,4 +76,3 @@ Re-run the numbers with: `python tools/make_test_video.py data && python run.py 
 - **The test footage is rendered**, not filmed, so that the hard cases happen on cue and the ground truth is exact. The pipeline reads only the video plus the 4-click calibration, so it runs unchanged on real footage. It has not been tuned on a real belt yet, and the first thing to do on site is a shadow run against the PLC count.
 - **Belt speed needs some texture near the belt edge.** Seams, wear or a strip of tape is enough. A perfectly uniform new belt needs tape marks, which are common on lines anyway.
 
-**Fix if a line needs it:** swap only the "find objects" step for a small INT8 detector (YOLO-nano or NanoDet class, about 1–3 M parameters) trained on a few hundred frames from that camera. Belt speed, tracking, counting and slip detection stay as they are.
